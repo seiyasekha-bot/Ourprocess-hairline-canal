@@ -7,6 +7,9 @@ by themselves, each leaving a marker behind in Phase 1, and they return
 home the moment the pointer leaves. No build step, no server, no JS
 framework — point a `<script>`-capable host at the file and it runs.
 
+**Live preview:** https://seiyasekha-bot.github.io/Ourprocess-hairline-canal/hairline-canal-embed.html
+(served straight from this repo via GitHub Pages — hover the gate to see it run)
+
 ## What's in this folder
 
 ```
@@ -58,6 +61,9 @@ fill its parent) and the height follows automatically.
   loading="lazy"
 ></iframe>
 ```
+
+To try it before wiring up your own hosting, point the iframe's `src` at
+the Pages URL above — it serves the exact file in this repo.
 
 - **Sizing:** set `width` (percentage, `max-width`, or a fixed px value)
   and `aspect-ratio: 5 / 4` on the iframe itself — that's the figure's
